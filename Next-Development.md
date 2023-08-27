@@ -6,3 +6,6 @@
 2. 주말을 제외한 5일간 매일 daily scrum을 통해 진행상황을 공유합니다.
 
 **daily scrum 가이드**
+
+## TDD
+Next 단국대학교 총학생회 프론트엔드 프로젝트는 테스트 기반 개발론(Test-Driven Development)에 따라 프로젝트를 진행합니다.
